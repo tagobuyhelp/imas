@@ -193,7 +193,6 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
     { src: '/uploads/imas_hero_image_2.webp', label: 'Interactive Executive Classroom' },
     { src: '/uploads/campus_tour/Classroom-Photo/IMG_7864.jpg', label: 'State-of-the-Art Auditorium' },
     { src: '/uploads/campus_tour/Classroom-Photo/DSC_0049.jpg', label: 'Case Discussion Lab' },
-    { src: '/uploads/pgdm_plus/hero_image2.png', label: 'Corporate Management Cohort' }
   ], [])
 
   useEffect(() => {
@@ -865,7 +864,7 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
       {/* ========================================================= */}
       {/* 1. TOP ANNOUNCEMENT BAR (MATCHING MAIN HEADER REFERENCE) */}
       {/* ========================================================= */}
-      <div className="bg-orange-800 text-white py-1.5 sm:py-2 text-xs border-b border-amber-500/20 overflow-hidden">
+      <div className="bg-[#071d3d] text-white py-1.5 sm:py-2 text-xs border-b border-[#00bcd4]/25 overflow-hidden">
         <div className="max-w-[1550px] mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           
           {/* Mobile View */}
@@ -892,7 +891,7 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
             <span className="text-slate-500">|</span>
             
             <span className="hidden md:inline text-slate-300">
-              Apply Before 30 November, 2026
+              Apply Before 31 December, 2026
             </span>
 
             {/* Countdown Badges */}
