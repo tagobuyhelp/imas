@@ -336,23 +336,23 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
   const expertVideos = [
     {
       id: 'video-1',
-      youtubeId: '3JZ_D3ELwOQ',
-      title: 'Industry Relevance of Management Education & Corporate Readiness',
-      expertName: 'Dr. Amitabh Ghosh',
-      designation: 'Senior Vice President & HR Head',
-      organisation: 'Tata Consultancy Services',
-      expertise: 'Talent Acquisition & Industry 4.0 Skills',
-      desc: 'Insights into how multidisciplinary business education and analytics tools transform fresh graduates into day-one productive corporate managers.'
+      youtubeId: 'z01O0NyN9r4',
+      title: 'PGDM Plus Programme Overview, Curriculum & Academic Excellence',
+      expertName: 'Dr. Kunal Sil',
+      designation: 'Dean of Academics',
+      organisation: 'IMAS Kolkata',
+      expertise: 'PGDM Programme Details',
+      desc: 'Insights from the Dean of Academics on how PGDM Plus integrates core management fundamentals, practical tools, and corporate readiness.'
     },
     {
       id: 'video-2',
-      youtubeId: 'L_LUpnjgPso',
-      title: 'Future Management Careers & Cross-Functional Leadership',
-      expertName: 'Rajesh Mukherjee',
-      designation: 'Managing Director',
-      organisation: 'PwC Strategic Advisory',
-      expertise: 'Corporate Finance & Global Consulting',
-      desc: 'Exploration of how dual-specialisation and global immersion give business leaders an unparalleled competitive edge in international markets.'
+      youtubeId: 'lVBNg1ispcE',
+      title: 'Student Feedback | Hear What Our Students Say',
+      expertName: 'IMAS PGDM Students',
+      designation: 'Student Voices & Campus Life',
+      organisation: 'IMAS Business School',
+      expertise: 'Student Testimonials',
+      desc: 'First-hand student experiences on faculty mentorship, analytics labs, summer internships, and placement preparation at IMAS.'
     }
   ]
 
@@ -784,20 +784,20 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
         <title>PGDM Plus | PGDM Course in Kolkata | IMAS Business School</title>
         <meta
           name="description"
-          content="Explore PGDM Plus at IMAS Business School — a 2-year full-time management programme with 5 specialisations, summer internship, practical tools, international immersion and 100% placement assistance. Highest CTC ₹18.5 LPA."
+          content="Advance your management career with PGDM Plus at IMAS Business School — 5 career specialisations, summer internship, practical tools, international immersion and 100% placement assistance. Highest CTC ₹18.5 LPA."
         />
         <link rel="canonical" href={canonicalUrl} />
         <meta property="og:title" content="PGDM Plus | IMAS Business School Kolkata" />
         <meta
           property="og:description"
-          content="Build Management Expertise. Develop Specialised Skills. Become Industry-Ready with AICTE Approved PGDM Plus."
+          content="Advance your management career with PGDM Plus at IMAS Business School — industry-ready management skills, specialised tracks and global immersion."
         />
         <meta property="og:type" content="website" />
         <meta property="og:url" content={canonicalUrl} />
         <meta property="og:image" content="https://www.imas.ac.in/uploads/campus_photos/NEW_IMAS_Building_Logo.png" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="PGDM Plus | IMAS Business School" />
-        <meta name="twitter:description" content="2-Year Full-Time PGDM Plus with Dual Specialisation & Global Immersion." />
+        <meta name="twitter:description" content="PGDM Plus with Dual Specialisation & Global Immersion at IMAS Kolkata." />
         <meta name="twitter:image" content="https://www.imas.ac.in/uploads/campus_photos/NEW_IMAS_Building_Logo.png" />
 
         {/* Structured JSON-LD Schema */}
@@ -1062,55 +1062,21 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
               {/* Eyebrow Tag */}
               <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#0c2440] border border-[#00bcd4]/40 backdrop-blur-xs text-[10px] sm:text-[11px] font-bold tracking-[0.12em] text-white uppercase shadow-xs">
                 <span className="w-1.5 h-1.5 rounded-full bg-yellow-400 animate-pulse shrink-0" />
-                <span>AICTE APPROVED • 2-YEAR FULL-TIME POSTGRADUATE PROGRAMME</span>
+                <span>IMAS BUSINESS SCHOOL • KOLKATA</span>
               </div>
 
-              {/* Master Display Headline (INSEAD/Cambridge Editorial + IMAS Hero Gradient) */}
-              <div className="space-y-1 sm:space-y-1.5">
+              {/* Master Display Headline */}
+              <div className="space-y-1.5 sm:space-y-2">
                 <h1 className="font-display text-2xl sm:text-4xl lg:text-[38px] xl:text-[42px] font-bold text-white leading-[1.15] tracking-tight">
-                  Build Management Expertise.{' '}
+                  Advance Your Management Career with{' '}
                   <span className="font-display bg-gradient-to-r from-orange-500 via-yellow-500 to-yellow-500 bg-clip-text text-transparent">
-                    Develop Specialised Skills.
-                  </span><br className="hidden sm:inline" />{' '}
-                  Become Industry-Ready.
+                    PGDM Plus at IMAS
+                  </span>
                 </h1>
 
-                <p className="text-xs sm:text-[13px] text-slate-200 max-w-xl leading-relaxed font-normal">
-                  Two-year, full-time postgraduate management programme combining management fundamentals, specialised learning, practical tools, industry exposure and career preparation.
+                <p className="text-xs sm:text-sm text-slate-200 max-w-xl leading-relaxed font-normal">
+                  Industry-aligned postgraduate management education combining business fundamentals, specialised domain tracks, hands-on tools, and corporate exposure.
                 </p>
-              </div>
-
-              {/* Key Programme Badges: Single-Line Auto-Marquee Track */}
-              <div className="overflow-hidden relative w-full py-0.5">
-                {/* Subtle side fade overlays */}
-                <div className="absolute left-0 inset-y-0 w-6 sm:w-10 bg-gradient-to-r from-[#071d3d] to-transparent z-10 pointer-events-none" />
-                <div className="absolute right-0 inset-y-0 w-6 sm:w-10 bg-gradient-to-l from-[#071d3d] to-transparent z-10 pointer-events-none" />
-
-                <div 
-                  className="flex items-center gap-2 sm:gap-2.5 w-max animate-marquee py-0.5"
-                  style={{ animationDuration: '22s' }}
-                >
-                  {[
-                    '2 Years Full-Time',
-                    '5 Specialisations',
-                    'Dual Specialisation Option',
-                    'Summer Internship',
-                    'International Immersion',
-                    '2 Years Full-Time',
-                    '5 Specialisations',
-                    'Dual Specialisation Option',
-                    'Summer Internship',
-                    'International Immersion'
-                  ].map((b, idx) => (
-                    <span 
-                      key={`${b}-${idx}`} 
-                      className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-md bg-[#0c2444]/90 border border-slate-700/70 text-[10px] sm:text-[11px] font-semibold text-slate-200 backdrop-blur-xs whitespace-nowrap shadow-xs hover:border-[#00bcd4] hover:text-white transition-colors cursor-default"
-                    >
-                      <Check className="h-3 w-3 text-[#00d2d3] shrink-0" />
-                      <span>{b}</span>
-                    </span>
-                  ))}
-                </div>
               </div>
 
               {/* Mandatory Placement Metrics Row (3 Cards in 1 Row on Mobile & Desktop) */}
@@ -1206,35 +1172,6 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
                   </div>
                 </button>
               </div>
-
-              {/* Key Institutional Pillars (Matching Main Hero) */}
-              <div className="pt-2 border-t border-white/10 mt-0.5">
-                <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-1.5 sm:gap-2">
-                  {[
-                    { label: 'AICTE Approved', icon: Award },
-                    { label: 'AI-Enhanced Learning', icon: Sparkles },
-                    { label: 'Global Partnerships', icon: Globe },
-                    { label: 'Industry Mentorship', icon: Briefcase },
-                    { label: 'Modern Infrastructure', icon: Building2 },
-                  ].map((item, idx) => {
-                    const Icon = item.icon
-                    return (
-                      <div 
-                        key={item.label}
-                        className={`flex items-center gap-1.5 px-2 py-1 rounded-md bg-[#0c2444]/80 hover:bg-[#12315e] border border-slate-700/60 hover:border-[#38bdf8]/50 backdrop-blur-xs transition-all duration-200 shadow-xs group cursor-default ${
-                          idx === 4 ? 'col-span-2 sm:col-span-1 justify-center sm:justify-start' : 'justify-center sm:justify-start'
-                        }`}
-                      >
-                        <Icon className="w-3 h-3 text-[#38bdf8] group-hover:text-cyan-300 shrink-0" />
-                        <span className="text-[11px] font-semibold text-slate-200 group-hover:text-white transition-colors truncate">
-                          {item.label}
-                        </span>
-                      </div>
-                    )
-                  })}
-                </div>
-              </div>
-
             </div>
 
             {/* Right Column: Featured Programme / Live Campus Slider Card (Matching Main Hero) */}
@@ -1465,7 +1402,7 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
                 ))}
               </div>
               <span className="text-[11px] sm:text-xs font-bold text-slate-700">
-                AICTE Approved • Newtown Campus, Kolkata • Phase II Admissions 2026
+                IMAS Business School • Newtown Campus, Kolkata • Phase II Admissions 2026
               </span>
             </div>
 
@@ -1815,13 +1752,13 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
             {/* Eyebrow Tag with Pulsing Yellow Dot */}
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#0c2440] border border-[#00bcd4]/40 text-[11px] sm:text-xs font-bold tracking-[0.14em] text-white uppercase shadow-md mb-2 sm:mb-3">
               <span className="w-1.5 h-1.5 rounded-full bg-yellow-400 animate-pulse shrink-0" />
-              <span className="text-cyan-300 font-bold">Corporate Endorsements</span>
+              <span className="text-cyan-300 font-bold">Programme &amp; Student Voices</span>
             </div>
             <h2 className="font-display text-2xl sm:text-4xl lg:text-[42px] font-bold text-[#0c2340] tracking-tight mt-1">
-              Expert Testimonials <Amp /> <span className="font-display bg-gradient-to-r from-orange-500 via-yellow-500 to-amber-500 bg-clip-text text-transparent">Industry Voices</span>
+              Academic Insights <Amp /> <span className="font-display bg-gradient-to-r from-orange-500 via-yellow-500 to-amber-500 bg-clip-text text-transparent">Student Testimonials</span>
             </h2>
             <p className="text-xs sm:text-base text-slate-600 mt-1.5 sm:mt-2">
-              Hear what corporate leaders and hiring directors say about IMAS graduates and managerial preparedness.
+              Explore PGDM Plus programme details with our Dean of Academics and hear directly from IMAS students.
             </p>
           </div>
 
@@ -2045,222 +1982,70 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
       </section>
 
       {/* ========================================================= */}
-      {/* 11, 12, 13, 14. CURRICULUM ARCHITECTURE (TABS)           */}
+      {/* 11, 12, 13, 14. CURRICULUM, EVALUATION & SUMMER INTERNSHIP */}
       {/* ========================================================= */}
-      <section id="curriculum" className="py-16 bg-white border-b border-slate-200 overflow-hidden">
-        <div className="max-w-[1550px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-10 reveal-init">
-            {/* Eyebrow Tag with Pulsing Yellow Dot */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0c2440] border border-[#00bcd4]/40 text-xs font-bold tracking-[0.14em] text-white uppercase shadow-md mb-3">
-              <span className="w-1.5 h-1.5 rounded-full bg-yellow-400 animate-pulse shrink-0" />
-              <span className="text-cyan-300 font-bold">Academic Blueprint</span>
-            </div>
-            <h2 className="font-display text-3xl sm:text-4xl lg:text-[42px] font-bold text-[#0c2340] tracking-tight mt-1">
-              Structured <span className="font-display bg-gradient-to-r from-orange-500 via-yellow-500 to-amber-500 bg-clip-text text-transparent">Curriculum by Semester</span>
-            </h2>
-            <p className="text-sm sm:text-base text-slate-600 mt-2">
-              <strong className="text-slate-900 font-semibold">Critical Academic Logic:</strong> Semester I <Amp className="ampersand font-sans font-bold text-slate-800 mx-1 inline-block" /> II are common management foundation to all specialisations. Semester III <Amp className="ampersand font-sans font-bold text-slate-800 mx-1 inline-block" /> IV are specialized and domain-specific.
-            </p>
-          </div>
-
-          {/* Year Switcher Tabs */}
-          <div className="flex justify-center mb-8">
-            <div className="p-1 rounded-xl bg-slate-100 border border-slate-200 flex gap-1">
-              <button
-                onClick={() => setActiveCurriculumYear('year1')}
-                className={`px-6 py-2 rounded-lg text-xs font-bold transition-all ${
-                  activeCurriculumYear === 'year1'
-                    ? 'bg-gradient-to-r from-[#0c2440] via-[#103258] to-[#0c2440] text-cyan-300 border border-[#00bcd4]/40 shadow-md font-bold'
-                    : 'text-slate-600 hover:text-[#0c2440]'
-                }`}
-              >
-                Year 1: Foundation (Sem I <Amp className="ampersand font-sans font-bold mx-1 inline-block" /> II)
-              </button>
-              <button
-                onClick={() => setActiveCurriculumYear('year2')}
-                className={`px-6 py-2 rounded-lg text-xs font-bold transition-all ${
-                  activeCurriculumYear === 'year2'
-                    ? 'bg-gradient-to-r from-[#0c2440] via-[#103258] to-[#0c2440] text-cyan-300 border border-[#00bcd4]/40 shadow-md font-bold'
-                    : 'text-slate-600 hover:text-[#0c2440]'
-                }`}
-              >
-                Year 2: Specialisation (Sem III <Amp className="ampersand font-sans font-bold mx-1 inline-block" /> IV)
-              </button>
+      <section id="curriculum" className="py-12 sm:py-16 bg-white border-b border-slate-200 overflow-hidden">
+        <div className="max-w-[1550px] mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          {/* Brochure CTA for Course Curriculum, Evaluation Methodology & Fees */}
+          <div className="max-w-4xl mx-auto rounded-2xl bg-gradient-to-br from-[#0c2440] via-[#0f2c4e] to-[#071d3d] text-white border border-[#1e3e6b] p-6 sm:p-10 shadow-2xl relative overflow-hidden reveal-init">
+            <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-yellow-400 via-[#00bcd4] to-amber-500" />
+            <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+              <div className="space-y-3 max-w-2xl">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-[#00bcd4]/40 text-[11px] font-bold tracking-[0.14em] text-cyan-300 uppercase">
+                  <span className="w-1.5 h-1.5 rounded-full bg-yellow-400 animate-pulse shrink-0" />
+                  <span>Academic Blueprint &amp; Brochure</span>
+                </div>
+                <h2 className="font-display text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                  Course Curriculum, Evaluation Methodology <Amp className="ampersand font-sans font-bold text-amber-400 mx-1 inline-block" /> Fee Details
+                </h2>
+                <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                  Explore the complete semester-wise syllabus (Year 1 Management Foundation &amp; Year 2 Domain Specialisation), 50-30-20 evaluation methodology, capstone defense, and official fee schedule in the PGDM Plus Brochure.
+                </p>
+              </div>
+              <div className="shrink-0 w-full md:w-auto">
+                <Button
+                  onClick={handleDownloadBrochure}
+                  size="lg"
+                  className="w-full md:w-auto h-12 rounded-xl bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:to-yellow-400 text-slate-950 font-extrabold text-xs sm:text-sm px-6 shadow-xl shimmer-hover active:scale-95 transition-all flex items-center justify-center gap-2"
+                >
+                  <Download className="h-4 w-4 shrink-0" />
+                  <span>Download PGDM Plus Brochure</span>
+                </Button>
+              </div>
             </div>
           </div>
 
-          {/* YEAR 1 CURRICULUM (SEMESTER I & II) */}
-          {activeCurriculumYear === 'year1' && (
-            <div className="max-w-4xl mx-auto space-y-6">
-              {/* Highlight Banner */}
-              <div className="p-3.5 rounded-xl bg-gradient-to-r from-[#0c2440] via-[#103258] to-[#0c2440] border border-cyan-400/40 text-white text-xs font-bold flex items-center justify-between shadow-md">
-                <span className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-amber-400" />
-                  <span className="tracking-wide">COMMON MANAGEMENT FOUNDATION — MANDATORY FOR ALL SPECIALISATIONS</span>
-                </span>
-                <span className="hidden sm:inline-block text-[11px] font-semibold text-amber-300 bg-white/10 px-2.5 py-1 rounded-md border border-white/15">6 Subjects Per Semester</span>
-              </div>
-
-              {/* Semester I / II Tabs */}
-              <div className="flex border-b border-slate-200">
-                <button
-                  onClick={() => setActiveSem1Tab('sem1')}
-                  className={`pb-3 px-6 text-sm font-bold border-b-2 transition-all ${
-                    activeSem1Tab === 'sem1' ? 'border-[#00bcd4] text-[#0c2440] font-black' : 'border-transparent text-slate-500 hover:text-[#0c2440]'
-                  }`}
-                >
-                  Semester I (Foundation)
-                </button>
-                <button
-                  onClick={() => setActiveSem1Tab('sem2')}
-                  className={`pb-3 px-6 text-sm font-bold border-b-2 transition-all ${
-                    activeSem1Tab === 'sem2' ? 'border-[#00bcd4] text-[#0c2340] font-black' : 'border-transparent text-slate-500 hover:text-[#0c2440]'
-                  }`}
-                >
-                  Semester II (Functional Core <Amp className="ampersand font-sans font-bold mx-1 inline-block" /> Lab)
-                </button>
-              </div>
-
-              {/* Mobile Swipe Hint */}
-              <div className="flex sm:hidden items-center justify-end gap-1 text-[10px] text-slate-500 font-medium mb-1">
-                <span>Swipe 6 semester subjects</span>
-                <ArrowRight className="w-3 h-3 text-cyan-600" />
-              </div>
-
-              {/* Subjects List: Mobile Horizontal Swipe, Desktop 2-Col Grid */}
-              <div className="flex overflow-x-auto pb-3 pt-2 gap-2.5 snap-x snap-mandatory scrollbar-hide sm:grid sm:grid-cols-2 sm:gap-3 sm:overflow-visible">
-                {year1Syllabus[activeSem1Tab].subjects.map((sub, i) => (
-                  <div 
-                    key={sub.name} 
-                    className="w-[230px] xs:w-[250px] sm:w-auto shrink-0 snap-start sm:shrink p-3.5 sm:p-4 rounded-xl bg-[#0c2440] text-white border border-[#1e3e6b] shadow-md hover:border-cyan-400 hover:shadow-cyan-500/20 sm:hover:translate-x-1.5 transition-all duration-200 flex items-start gap-3 group"
-                  >
-                    <span className="flex-shrink-0 h-6 w-6 rounded-md bg-white/10 group-hover:bg-[#00bcd4] text-cyan-300 group-hover:text-[#0c2440] text-xs font-bold flex items-center justify-center transition-colors">
-                      0{i + 1}
-                    </span>
-                    <div>
-                      <div className="text-[11px] font-mono font-semibold text-cyan-300">{sub.code}</div>
-                      <div className="text-sm font-bold text-white mt-0.5 group-hover:text-cyan-200 transition-colors">{sub.name}</div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-
-              {/* SUMMER INTERNSHIP HIGHLIGHT (Section 13) */}
-              <div className="mt-8 p-6 rounded-2xl bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 text-slate-900">
-                <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-4">
-                  <div>
-                    <span className="text-[11px] font-extrabold uppercase tracking-wider text-amber-800 bg-amber-200/60 px-2.5 py-0.5 rounded">
-                      Transition Period
-                    </span>
-                    <h3 className="font-display text-xl font-bold text-slate-900 mt-1">
-                      8–10 Week Summer Corporate Internship
-                    </h3>
-                    <p className="text-xs text-slate-600">From Classroom Learning to Real-World Industry Exposure</p>
-                  </div>
-                  <Button onClick={handleDownloadBrochure} variant="outline" size="sm" className="border-amber-400 text-amber-900 bg-white hover:bg-amber-100 text-xs font-bold">
-                    Internship Details
-                  </Button>
-                </div>
-
-                {/* Mobile Swipe Hint */}
-                <div className="flex sm:hidden items-center justify-end gap-1 text-[10px] text-amber-800 font-medium mb-1">
-                  <span>Swipe 4 highlights</span>
-                  <ArrowRight className="w-3 h-3 text-amber-700" />
-                </div>
-                <div className="flex overflow-x-auto pb-2 gap-2.5 snap-x snap-mandatory scrollbar-hide sm:grid sm:grid-cols-4 sm:gap-3 pt-1 sm:overflow-visible">
-                  {[
-                    { title: 'Industry Exposure', desc: 'Direct corporate workspace immersion' },
-                    { title: 'Practical Application', desc: 'Execute live management analytics models' },
-                    { title: 'Professional Skills', desc: 'Cross-functional teamwork & leadership' },
-                    { title: 'Career Awareness', desc: 'Pre-Placement Offer (PPO) opportunities' }
-                  ].map((card) => (
-                    <div key={card.title} className="w-[170px] sm:w-auto shrink-0 snap-start sm:shrink p-3 bg-white/80 rounded-xl border border-amber-200/60">
-                      <div className="font-bold text-xs text-slate-900">{card.title}</div>
-                      <div className="text-[11px] text-slate-500 mt-0.5">{card.desc}</div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          )}
-
-          {/* YEAR 2 CURRICULUM (TWO-LEVEL NESTED TABS - Section 14) */}
-          {activeCurriculumYear === 'year2' && (
-            <div className="max-w-4xl mx-auto space-y-6">
-              {/* Level 1 Tabs: Specialisations */}
+          {/* SUMMER INTERNSHIP HIGHLIGHT */}
+          <div className="max-w-4xl mx-auto p-6 rounded-2xl bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200 text-slate-900">
+            <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-4">
               <div>
-                <p className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Level 1: Select Specialisation Area</p>
-                <div className="flex overflow-x-auto pb-2 scrollbar-none gap-2">
-                  {specialisationsList.map((spec) => (
-                    <button
-                      key={spec.id}
-                      onClick={() => setActiveSpecialisation(spec.id)}
-                      className={`px-4 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition-all border ${
-                        activeSpecialisation === spec.id
-                          ? 'bg-gradient-to-r from-[#0c2440] via-[#103258] to-[#0c2440] text-cyan-300 border-[#00bcd4]/50 shadow-md font-black'
-                          : 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200 hover:border-cyan-400'
-                      }`}
-                    >
-                      {spec.name}
-                    </button>
-                  ))}
-                </div>
-              </div>
-
-              {/* Level 2 Tabs: Semester III vs Semester IV */}
-              <div>
-                <p className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Level 2: Select Semester</p>
-                <div className="flex border-b border-slate-200">
-                  <button
-                    onClick={() => setActiveSemYear2Tab('sem3')}
-                    className={`pb-3 px-6 text-sm font-bold border-b-2 transition-all ${
-                      activeSemYear2Tab === 'sem3' ? 'border-[#00bcd4] text-[#0c2440] font-black' : 'border-transparent text-slate-500 hover:text-[#0c2440]'
-                    }`}
-                  >
-                    Semester III (Domain Depth)
-                  </button>
-                  <button
-                    onClick={() => setActiveSemYear2Tab('sem4')}
-                    className={`pb-3 px-6 text-sm font-bold border-b-2 transition-all ${
-                      activeSemYear2Tab === 'sem4' ? 'border-[#00bcd4] text-[#0c2440] font-black' : 'border-transparent text-slate-500 hover:text-[#0c2440]'
-                    }`}
-                  >
-                    Semester IV (Strategic <Amp className="ampersand font-sans font-bold mx-1 inline-block" /> Capstone)
-                  </button>
-                </div>
-              </div>
-
-              {/* Mobile Swipe Hint */}
-              <div className="flex sm:hidden items-center justify-end gap-1 text-[10px] text-slate-500 font-medium mb-1">
-                <span>Swipe semester subjects</span>
-                <ArrowRight className="w-3 h-3 text-cyan-600" />
-              </div>
-
-              {/* Specialisation Subjects: Mobile Horizontal Swipe, Desktop 2-Col Grid */}
-              <div className="flex overflow-x-auto pb-3 pt-2 gap-2.5 snap-x snap-mandatory scrollbar-hide sm:grid sm:grid-cols-2 sm:gap-3 sm:overflow-visible">
-                {year2Syllabus[activeSpecialisation][activeSemYear2Tab].map((subjectName, i) => (
-                  <div 
-                    key={subjectName} 
-                    className="w-[230px] xs:w-[250px] sm:w-auto shrink-0 snap-start sm:shrink p-3.5 sm:p-4 rounded-xl bg-[#0c2440] text-white border border-[#1e3e6b] shadow-md hover:border-cyan-400 hover:shadow-cyan-500/20 sm:hover:translate-x-1.5 transition-all duration-200 flex items-start gap-3 group"
-                  >
-                    <span className="flex-shrink-0 h-6 w-6 rounded-md bg-white/10 group-hover:bg-[#00bcd4] text-cyan-300 group-hover:text-[#0c2440] text-xs font-bold flex items-center justify-center transition-colors">
-                      0{i + 1}
-                    </span>
-                    <div className="text-sm font-bold text-white group-hover:text-cyan-200 transition-colors">{subjectName}</div>
-                  </div>
-                ))}
-              </div>
-
-              {/* Capstone Project Card Note */}
-              <div className="p-4 rounded-xl bg-gradient-to-r from-[#0c2440] via-[#103258] to-[#0c2440] border border-cyan-400/40 text-xs text-white flex items-center justify-between gap-3 shadow-md">
-                <span className="font-semibold flex items-center gap-2">
-                  <Award className="h-4 w-4 text-amber-400 shrink-0" />
-                  <span>Every Year 2 student completes an Industry-Based Live Capstone Defense evaluated by corporate leaders.</span>
+                <span className="text-[11px] font-extrabold uppercase tracking-wider text-amber-800 bg-amber-200/60 px-2.5 py-0.5 rounded">
+                  Transition Period
                 </span>
-                <span className="font-bold text-amber-300 bg-amber-500/20 border border-amber-500/30 px-3 py-1 rounded-full shrink-0">Non-Negotiable Core</span>
+                <h3 className="font-display text-xl font-bold text-slate-900 mt-1">
+                  8–10 Week Summer Corporate Internship
+                </h3>
+                <p className="text-xs text-slate-600">From Classroom Learning to Real-World Industry Exposure</p>
               </div>
+              <Button onClick={handleDownloadBrochure} variant="outline" size="sm" className="border-amber-400 text-amber-900 bg-white hover:bg-amber-100 text-xs font-bold">
+                Internship Details
+              </Button>
             </div>
-          )}
+
+            <div className="flex overflow-x-auto pb-2 gap-2.5 snap-x snap-mandatory scrollbar-hide sm:grid sm:grid-cols-4 sm:gap-3 pt-1 sm:overflow-visible">
+              {[
+                { title: 'Industry Exposure', desc: 'Direct corporate workspace immersion' },
+                { title: 'Practical Application', desc: 'Execute live management analytics models' },
+                { title: 'Professional Skills', desc: 'Cross-functional teamwork & leadership' },
+                { title: 'Career Awareness', desc: 'Pre-Placement Offer (PPO) opportunities' }
+              ].map((card) => (
+                <div key={card.title} className="w-[170px] sm:w-auto shrink-0 snap-start sm:shrink p-3 bg-white/80 rounded-xl border border-amber-200/60">
+                  <div className="font-bold text-xs text-slate-900">{card.title}</div>
+                  <div className="text-[11px] text-slate-500 mt-0.5">{card.desc}</div>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
@@ -2540,56 +2325,6 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
       </section>
 
       {/* ========================================================= */}
-      {/* 18. ASSESSMENT FRAMEWORK                                  */}
-      {/* ========================================================= */}
-      <section className="py-10 sm:py-14 bg-slate-50 border-b border-slate-200 overflow-hidden">
-        <div className="max-w-[1550px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-10 reveal-init">
-            {/* Eyebrow Tag with Pulsing Yellow Dot */}
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#0c2440] border border-[#00bcd4]/40 text-[11px] sm:text-xs font-bold tracking-[0.14em] text-white uppercase shadow-md mb-2 sm:mb-3">
-              <span className="w-1.5 h-1.5 rounded-full bg-yellow-400 animate-pulse shrink-0" />
-              <span className="text-cyan-300 font-bold">Evaluation Methodology</span>
-            </div>
-            <h2 className="font-display text-2xl sm:text-4xl lg:text-[42px] font-bold text-[#0c2340] tracking-tight mt-1">
-              Holistic <span className="font-display bg-gradient-to-r from-orange-500 via-yellow-500 to-amber-500 bg-clip-text text-transparent">Assessment Framework</span>
-            </h2>
-            <p className="text-xs sm:text-base text-slate-600 mt-1.5 sm:mt-2">
-              Balanced evaluation weighting conceptual theoretical rigor, software mastery, and strategic viva defense.
-            </p>
-          </div>
-
-          {/* Mobile Swipe Hint */}
-          <div className="flex md:hidden items-center justify-end gap-1 text-[10px] text-slate-500 font-medium -mt-3 mb-2 px-1">
-            <span>Swipe assessment weights</span>
-            <ArrowRight className="w-3 h-3 text-cyan-600" />
-          </div>
-
-          <div className="flex overflow-x-auto pb-3 pt-2 gap-3 snap-x snap-mandatory scrollbar-hide md:grid md:grid-cols-3 md:gap-6 max-w-4xl mx-auto md:overflow-visible">
-            <div className="w-[220px] xs:w-[250px] shrink-0 snap-start md:w-auto md:shrink p-4 sm:p-6 rounded-xl sm:rounded-2xl bg-[#0c2440] text-white border border-[#1e3e6b] text-center shadow-xl card-hover-lift hover:border-amber-400 hover:shadow-amber-500/20 transition-all duration-300 reveal-init reveal-delay-100 relative overflow-hidden">
-              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-amber-400 to-yellow-500" />
-              <div className="font-display text-3xl sm:text-4xl md:text-5xl font-black text-amber-400 tracking-tight mb-1 sm:mb-2">50%</div>
-              <h3 className="text-sm sm:text-base font-bold text-white mb-0.5 sm:mb-1">Theory Examination</h3>
-              <p className="text-[11px] sm:text-xs text-slate-300 font-normal">Conceptual mastery, case solutions, analytical business reasoning, and written end-term exams.</p>
-            </div>
-
-            <div className="w-[220px] xs:w-[250px] shrink-0 snap-start md:w-auto md:shrink p-4 sm:p-6 rounded-xl sm:rounded-2xl bg-[#0c2440] text-white border border-[#1e3e6b] text-center shadow-xl card-hover-lift hover:border-cyan-400 hover:shadow-cyan-500/20 transition-all duration-300 reveal-init reveal-delay-200 relative overflow-hidden">
-              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-cyan-400 to-sky-500" />
-              <div className="font-display text-3xl sm:text-4xl md:text-5xl font-black text-cyan-400 tracking-tight mb-1 sm:mb-2">30%</div>
-              <h3 className="text-sm sm:text-base font-bold text-white mb-0.5 sm:mb-1">Tool / Lab / Skill Work</h3>
-              <p className="text-[11px] sm:text-xs text-slate-300 font-normal">Continuous lab evaluations, Power BI dashboards, advanced Excel modeling, and live software audits.</p>
-            </div>
-
-            <div className="w-[220px] xs:w-[250px] shrink-0 snap-start md:w-auto md:shrink p-4 sm:p-6 rounded-xl sm:rounded-2xl bg-[#0c2440] text-white border border-[#1e3e6b] text-center shadow-xl card-hover-lift hover:border-sky-400 hover:shadow-blue-500/20 transition-all duration-300 reveal-init reveal-delay-300 relative overflow-hidden">
-              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-400 to-indigo-500" />
-              <div className="font-display text-3xl sm:text-4xl md:text-5xl font-black text-sky-400 tracking-tight mb-1 sm:mb-2">20%</div>
-              <h3 className="text-sm sm:text-base font-bold text-white mb-0.5 sm:mb-1">Viva / Project Defense</h3>
-              <p className="text-[11px] sm:text-xs text-slate-300 font-normal">Summer internship viva voce, 20+ presentations, and final industry-based capstone project defense.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ========================================================= */}
       {/* 19. PLACEMENTS & CAREER SUPPORT                           */}
       {/* ========================================================= */}
       <section id="placements" className="py-10 sm:py-16 bg-white border-b border-slate-200 overflow-hidden">
@@ -2665,7 +2400,7 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
           {/* 6 Career Support Pillars */}
           <div className="max-w-5xl mx-auto">
             <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 text-center mb-6 reveal-init">
-              Our 6-Pillar Employability Enhancement Program
+              Our 6-Pillar Employability Enhancement Programme
             </h3>
             
             {/* Mobile Swipe Hint */}
@@ -2797,21 +2532,44 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
             </p>
           </div>
 
-          {/* Eligibility Card (Deep Blue Card on White Bg) */}
-          <div className="max-w-3xl mx-auto mb-6 sm:mb-12 p-4 sm:p-6 rounded-xl sm:rounded-2xl bg-[#0c2440] text-white border border-[#1e3e6b] shadow-xl card-hover-lift hover:border-cyan-400 hover:shadow-cyan-500/20 transition-all duration-300 reveal-init relative overflow-hidden">
-            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-cyan-400 via-yellow-400 to-amber-500" />
-            <div className="flex items-start gap-2.5 sm:gap-3">
-              <CheckCircle2 className="h-5 w-5 sm:h-6 sm:w-6 text-amber-400 flex-shrink-0 mt-0.5" />
-              <div>
-                <h3 className="text-sm sm:text-base font-bold text-white">Minimum Academic Eligibility Criteria</h3>
-                <p className="text-xs sm:text-sm text-slate-200 mt-1 leading-relaxed font-normal">
-                  "Bachelor's degree from a recognised university/institution, subject to applicable programme and admission requirements."
-                </p>
-                <p className="text-[11px] sm:text-xs text-cyan-300 mt-1.5 sm:mt-2">
-                  * Final-year graduation candidates awaiting results are also eligible to apply provisionally. Valid entrance scores (CAT, MAT, XAT, CMAT, ATMA or IMAS Entrance) are accepted.
-                </p>
+          {/* Prominent Eligibility Card with Pointers */}
+          <div className="max-w-4xl mx-auto mb-8 sm:mb-12 p-5 sm:p-8 rounded-2xl bg-[#0c2440] text-white border-2 border-[#00bcd4]/50 shadow-2xl card-hover-lift hover:border-amber-400 transition-all duration-300 reveal-init relative overflow-hidden">
+            <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-cyan-400 via-yellow-400 to-amber-500" />
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5 pb-4 border-b border-white/10">
+              <div className="flex items-center gap-3">
+                <div className="h-10 w-10 rounded-xl bg-amber-500/20 border border-amber-400/40 text-amber-400 flex items-center justify-center shrink-0">
+                  <CheckCircle2 className="h-6 w-6" />
+                </div>
+                <div>
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-cyan-300 block">Mandatory Criteria</span>
+                  <h3 className="text-lg sm:text-xl font-bold text-white">Eligibility Criteria for PGDM Plus</h3>
+                </div>
               </div>
+              <span className="self-start sm:self-center text-[11px] font-bold px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-400/30">
+                2026 Admissions
+              </span>
             </div>
+
+            <ul className="space-y-3 text-xs sm:text-sm text-slate-200">
+              <li className="flex items-start gap-2.5">
+                <Check className="h-4 w-4 text-amber-400 shrink-0 mt-0.5" />
+                <span><strong className="text-white">Graduation Degree:</strong> Bachelor&apos;s degree in any discipline from a recognised university or institution.</span>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <Check className="h-4 w-4 text-amber-400 shrink-0 mt-0.5" />
+                <span><strong className="text-white">Final-Year Students:</strong> Final-year graduation candidates awaiting results are eligible to apply provisionally.</span>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <Check className="h-4 w-4 text-amber-400 shrink-0 mt-0.5" />
+                <span><strong className="text-white">Entrance Scores Accepted:</strong> Valid scores in CAT, MAT, XAT, CMAT, ATMA, or equivalent national-level tests.</span>
+              </li>
+              <li className="flex items-start gap-2.5 p-3 rounded-xl bg-amber-500/15 border border-amber-400/40 text-amber-100">
+                <Sparkles className="h-4 w-4 text-yellow-400 shrink-0 mt-0.5" />
+                <span className="font-semibold">
+                  Candidates without valid entrance exam scores will be required to take the IMASAT admission test conducted by IMAS.
+                </span>
+              </li>
+            </ul>
           </div>
 
           {/* Mobile Swipe Hint */}
@@ -2881,42 +2639,27 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
             </p>
           </div>
 
-          {/* Fee Table Card (Deep Blue on Light Bg) */}
+          {/* Fee Brochure CTA Card */}
           <div className="max-w-2xl mx-auto bg-[#0c2440] text-white rounded-2xl border border-[#1e3e6b] overflow-hidden shadow-2xl card-hover-lift hover:border-cyan-400 hover:shadow-cyan-500/20 transition-all duration-300 reveal-init relative">
             <div className="h-1.5 bg-gradient-to-r from-yellow-500 via-[#00a8cc] to-[#1d4ed8]" />
-            <div className="bg-[#081a33] text-white p-4 sm:p-5 flex items-center justify-between border-b border-white/10">
-              <div>
-                <h3 className="text-lg font-bold">PGDM Plus (2-Year Full-Time)</h3>
-                <p className="text-xs text-cyan-300">AICTE Approved • IMAS Business School</p>
-              </div>
-              <span className="text-xs bg-amber-400/20 text-amber-300 border border-amber-400/30 px-3 py-1 rounded-full font-bold">
+            <div className="p-6 sm:p-8 text-center space-y-4">
+              <span className="inline-block text-xs bg-amber-400/20 text-amber-300 border border-amber-400/30 px-3 py-1 rounded-full font-bold">
                 Batch 2026–28
               </span>
-            </div>
-
-            <div className="p-6 divide-y divide-white/10">
-              <div className="py-3 flex items-center justify-between text-sm hover:bg-white/5 px-3 rounded-lg -mx-3 transition-colors duration-150">
-                <span className="text-slate-300 font-medium">Programme / Tuition Fee</span>
-                <span className="text-white font-bold font-mono">₹5,45,000</span>
-              </div>
-              <div className="py-3 flex items-center justify-between text-sm hover:bg-white/5 px-3 rounded-lg -mx-3 transition-colors duration-150">
-                <span className="text-slate-300 font-medium">Admission Charges</span>
-                <span className="text-white font-bold font-mono">₹50,000</span>
-              </div>
-              <div className="py-3 flex items-center justify-between text-sm hover:bg-white/5 px-3 rounded-lg -mx-3 transition-colors duration-150">
-                <span className="text-slate-300 font-medium">Other Applicable Academic Charges</span>
-                <span className="text-white font-bold font-mono">₹21,600</span>
-              </div>
-              <div className="pt-4 pb-2 flex items-center justify-between text-base sm:text-lg bg-gradient-to-r from-[#081a33] via-[#0c2440] to-[#081a33] -mx-6 px-6 border-t-2 border-yellow-400/60">
-                <span className="text-white font-extrabold">Total Programme Fee</span>
-                <span className="font-display bg-gradient-to-r from-yellow-400 to-amber-300 bg-clip-text text-transparent font-black text-2xl font-mono">₹6,16,600</span>
-              </div>
-            </div>
-
-            <div className="p-4 bg-[#081a33] border-t border-white/10 text-center">
-              <p className="text-[11px] text-slate-300 leading-relaxed">
-                * Flexible semester installment plans are available. IMAS offers comprehensive financial guidance and education loan documentation support.
+              <h3 className="text-xl sm:text-2xl font-bold text-white">PGDM Plus Fee Schedule &amp; Installment Options</h3>
+              <p className="text-xs sm:text-sm text-slate-300 max-w-lg mx-auto leading-relaxed">
+                Complete tuition breakdown, semester installment schedules, and scholarship criteria are included in the official PGDM Plus Brochure.
               </p>
+              <div className="pt-2">
+                <Button
+                  onClick={handleDownloadBrochure}
+                  size="lg"
+                  className="h-11 rounded-xl bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:to-yellow-400 text-slate-950 font-extrabold text-xs sm:text-sm px-6 shadow-lg shimmer-hover active:scale-95 transition-all inline-flex items-center gap-2"
+                >
+                  <Download className="h-4 w-4" />
+                  <span>Download Brochure for Fee Details</span>
+                </Button>
+              </div>
             </div>
           </div>
 

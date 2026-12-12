@@ -20,6 +20,12 @@ type Page = {
  */
 const pages: Page[] = [
     {
+        title: 'PGDM Plus (New Master Spec - 2026)',
+        desc: 'Updated interactive specification with streamlined Hero, Dean & Student video testimonials, brochure CTA, and IMASAT eligibility.',
+        link: '/pgdm-plus-new',
+        status: 'new'
+    },
+    {
         title: 'PGDM in AI & Data Science',
         desc: 'New compact template design for AI & Data Science.',
         link: '/pgdm-ai-data-science',
