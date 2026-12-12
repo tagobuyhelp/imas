@@ -165,7 +165,7 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
 
   useEffect(() => {
     const targetDate = new Date(IMAS_DATES.APPLICATION_DEADLINE).getTime()
-    const timer = setInterval(() => {
+    const updateCountdown = () => {
       const now = new Date().getTime()
       const distance = targetDate - now
       if (distance > 0) {
@@ -175,8 +175,12 @@ export function PgdmPlusNewLandingPage(): React.JSX.Element {
           minutes: Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60)),
           seconds: Math.floor((distance % (1000 * 60)) / 1000)
         })
+      } else {
+        setTimeLeft({ days: 0, hours: 0, minutes: 0, seconds: 0 })
       }
-    }, 1000)
+    }
+    updateCountdown()
+    const timer = setInterval(updateCountdown, 1000)
     return () => clearInterval(timer)
   }, [])
 
