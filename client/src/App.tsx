@@ -88,6 +88,7 @@ function AppContent(): React.JSX.Element {
         <Route path="/board-of-governors" element={<BoardOfGovernorsPage />} />
         <Route path="/statutory-committees" element={<StatutoryCommitteesPage />} />
         <Route path="/placements" element={<PlacementPage />} />
+        <Route path="/courses/pgdm" element={<Navigate to="/programs" replace />} />
         <Route path="/pgdm-executive-courses-kolkata" element={<Navigate to="/programs/pgdm-operations-working-executive" replace />} />
         <Route path="/pgdm-executive-courses-kolkata/" element={<Navigate to="/programs/pgdm-operations-working-executive" replace />} />
         <Route path="/pgdm-business-analytics-college-kolkata" element={<Navigate to="/programs" replace />} />
@@ -112,7 +113,6 @@ export function App(): React.JSX.Element {
         <EnquiryFormModal />
         <VideoModal />
         <Toaster />
-        {/* Chatbot handled via index.html (placeholder + loader script) */}
       </Router>
     </HelmetProvider>
   );

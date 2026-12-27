@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { Button } from '../../ui/button';
 import { 
   ArrowRight, Play, Calendar, Users, TrendingUp,
@@ -6,6 +7,7 @@ import {
 } from 'lucide-react';
 
 export function HeroSection() {
+  const navigate = useNavigate();
   const [activeCarouselDot, setActiveCarouselDot] = useState(0);
 
   const carouselImages = [
@@ -197,7 +199,7 @@ export function HeroSection() {
 
               {/* Action Button */}
               <Button 
-                onClick={() => window.location.href = '/courses/pgdm'}
+                onClick={() => navigate('/programs')}
                 className="w-full bg-gradient-to-r from-[#00bcd4] via-[#00a8cc] to-[#1d4ed8] hover:from-[#00acc1] hover:to-[#1e40af] text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 mt-3 text-xs sm:text-sm shadow-md transition-all"
               >
                 <span>View Programme Details</span>

@@ -15,7 +15,7 @@ export function ProgramsPage() {
     duration: '2 Years',
     location: 'Kolkata',
     format: 'Full Time - On Campus',
-    commencement: '19th Sep 2026',
+    commencement: 'July 2027',
     includes: 'Includes Industry Projects & Internships',
     locationDesc: 'Located near Smart City of Kolkata'
   };
@@ -321,7 +321,7 @@ export function ProgramsPage() {
                 </div>
                 <div className="space-y-1 sm:space-y-2">
                   <h3 className="font-bold text-gray-800 text-xs sm:text-sm uppercase tracking-wider">Start</h3>
-                  <p className="text-lg sm:text-3xl font-bold text-[#143674] mb-0.5 sm:mb-1">Sep 2026</p>
+                  <p className="text-lg sm:text-3xl font-bold text-[#143674] mb-0.5 sm:mb-1">July 2027</p>
                   <div className="flex items-center justify-center gap-1 sm:gap-2">
                     <div className="w-1.5 h-1.5 sm:w-2 sm:h-2 bg-orange-500 rounded-full animate-bounce"></div>
                     <p className="text-xs sm:text-sm text-gray-600 font-medium">Next Batch</p>

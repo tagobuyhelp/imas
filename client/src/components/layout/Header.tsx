@@ -144,7 +144,7 @@ export function Header({ currentPage, onMenuToggle }: HeaderProps) {
   useEffect(() => {
     const targetDate = new Date(IMAS_DATES.APPLICATION_DEADLINE).getTime();
 
-    const timer = setInterval(() => {
+    const updateCountdown = () => {
       const now = new Date().getTime();
       const distance = targetDate - now;
 
@@ -156,7 +156,10 @@ export function Header({ currentPage, onMenuToggle }: HeaderProps) {
           seconds: Math.floor((distance % (1000 * 60)) / 1000)
         });
       }
-    }, 1000);
+    };
+
+    updateCountdown();
+    const timer = setInterval(updateCountdown, 1000);
 
     return () => clearInterval(timer);
   }, []);
@@ -205,7 +208,7 @@ export function Header({ currentPage, onMenuToggle }: HeaderProps) {
             <span className="text-slate-500">|</span>
             
             <span className="hidden md:inline text-slate-300">
-              Apply Before 30 November, 2026
+              Apply Before 31 December, 2026
             </span>
 
             {/* Countdown Badges */}
